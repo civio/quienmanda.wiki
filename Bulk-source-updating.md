@@ -31,3 +31,5 @@ Some of the relations had been imported via CSV, so additionally:
         fact.save!
       end
     end
+
+Updating the properties is a bit tricky because of [this Rails issue](https://github.com/rails/rails/issues/6127), apparently fixed in Rails 4.2.
