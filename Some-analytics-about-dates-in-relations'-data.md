@@ -198,3 +198,4 @@ We want to find out what type of relations don't have populated to/from fields, 
          secretario/a general de               |     1
          consejero/a en la asamblea general de |     1
          consejero/a delegado de               |     1
+        ...
