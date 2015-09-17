@@ -18,6 +18,10 @@ A brief summary of the main components used in the app:
  * [fuzzy_match](https://github.com/seamusabshere/fuzzy_match): fuzzy matching on CVS imports
  * rack-cache
 
+### API
+
+[Quién Manda API Documentation](https://github.com/civio/quienmanda.es/wiki/Qui%C3%A9n-Manda-API)
+ 
 ###Administration
 
 Documentación sobre tareas de administración, a ordenar/explicar mejor:
