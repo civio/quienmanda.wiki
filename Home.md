@@ -1,4 +1,4 @@
-###Dependencies
+### Dependencies
 
 A brief summary of the main components used in the app:
 
@@ -22,7 +22,7 @@ A brief summary of the main components used in the app:
 
 [Quién Manda API Documentation](https://github.com/civio/quienmanda.es/wiki/Qui%C3%A9n-Manda-API)
  
-###Administration
+### Administration
 
 Documentación sobre tareas de administración, a ordenar/explicar mejor:
 
