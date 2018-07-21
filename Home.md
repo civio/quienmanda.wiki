@@ -32,3 +32,4 @@ Documentación sobre tareas de administración, a ordenar/explicar mejor:
 * [[Bulk source updating]]
 * [[Exporting relation data]]
 * [[Some analytics about dates in relations' data]]
+* [[QuienManda technical decisions]]
